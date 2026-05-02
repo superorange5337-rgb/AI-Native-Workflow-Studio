@@ -1,0 +1,16 @@
+# AI Native Workflow Studio
+
+A workflow platform powered by large language models, focusing on AI coding, long-document understanding, prompt engineering, content generation, and agent-based task automation.
+
+## Core Modules
+
+1. AI Coding Assistant
+2. Long Document Understanding
+3. Prompt Template Library
+4. Content Creation Workflow
+5. Agent-based Task Decomposition
+6. Automation Assistant
+
+## Planned MiMo API Usage
+
+MiMo API will be used for long-context reasoning, multi-step planning, code generation, document summarization, structured output generation, and agent workflow testing.
